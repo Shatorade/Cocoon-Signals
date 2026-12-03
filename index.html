@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMEN WILD — Enter the Unseen</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Space+Mono&display=swap');
+
+:root {
+  --black: #080d0b;
+  --green: #a5c8a4;
+  --muted: #89958b;
+  --white: #edf0e9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background:
+    linear-gradient(#080d0b55,#080d0bee),
+    url('https://images.unsplash.com/photo-1511497584788-876760111969?w=1800')
+    center/cover;
+}
+
+.eyebrow {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: var(--green);
+}
+
+h1 {
+  font-size: clamp(65px, 13vw, 150px);
+  font-weight: 300;
+  letter-spacing: 12px;
+  margin: 30px 0 5px;
+}
+
+.subtitle {
+  font-size: 23px;
+  letter-spacing: 3px;
+  font-style: italic;
+  color: #d2e1d1;
+}
+
+.launch {
+  margin-top: 60px;
+  padding: 15px 30px;
+  border: 1px solid #a5c8a466;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 24px;
+  border-bottom: 1px solid #ffffff18;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+section {
+  max-width: 1050px;
+  margin: auto;
+  padding: 110px 30px;
+}
+
+.section-label {
+  color: var(--green);
+  font-family: 'Space Mono', monospace;
+  letter-spacing: 4px;
+  font-size: 10px;
+}
+
+h2 {
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 300;
+  margin: 20px 0;
+}
+
+p {
+  color: #b9c2b9;
+  font-size: 21px;
+  line-height: 1.65;
+  max-width: 760px;
+}
+
+.quote {
+  color: var(--green);
+  font-size: 30px;
+  font-style: italic;
+  margin-top: 40px;
+}
+
+.image-panel {
+  height: 390px;
+  background-size: cover;
+  background-position: center;
+  margin: 35px 0;
+  border: 1px solid #a5c8a422;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.act {
+  border: 1px solid #a5c8a433;
+  padding: 28px;
+  background: #ffffff05;
+}
+
+.act span {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: var(--green);
+}
+
+.act h3 {
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.act p {
+  font-size: 17px;
+}
+
+.technology {
+  border-top: 1px solid #ffffff20;
+  border-bottom: 1px solid #ffffff20;
+  padding: 35px 0;
+  margin: 20px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 100px 20px;
+  background: #0e1711;
+}
+
+footer h2 {
+  letter-spacing: 8px;
+}
+
+footer p {
+  margin: auto;
+}
+
+a { transition: opacity .3s; }
+a:hover { opacity: .6; }
+
+@media(max-width:600px) {
+  nav { gap: 15px; }
+  section { padding: 75px 23px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="eyebrow">AN EXPERIMENT IN LIVING ART</div>
+  <h1>LUMEN WILD</h1>
+  <div class="subtitle">Where light becomes language.</div>
+  <div class="launch">
+    THE FIRST EMERGENCE · DECEMBER 30, 2026
+  </div>
+</header>
+
+<nav>
+  <a href="#world">THE WORLD</a>
+  <a href="#experience">THE EXPERIENCE</a>
+  <a href="#technology">THE TECHNOLOGY</a>
+  <a href="#mission">THE VISION</a>
+</nav>
+
+<section id="world">
+  <div class="section-label">001 / THE WORLD</div>
+  <h2>Enter the unseen.</h2>
+  <p>
+    LUMEN WILD is an immersive artistic universe where nature,
+    technology, movement, sound and light become one living experience.
+  </p>
+  <p>
+    Imagine ancient ruins illuminated by impossible colors.
+    Forests that breathe with underwater movement.
+    Shadows that respond to your presence.
+    A physical body transformed into a luminous sculpture.
+  </p>
+  <div class="quote">
+    The forest is the canvas. The body is the instrument.
+    Light is the storyteller.
+  </div>
+  <div class="image-panel"
+  style="background-image:url('https://images.unsplash.com/photo-1511497584788-876760111969?w=1400')">
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-label">002 / THE EXPERIENCE</div>
+  <h2>Six acts. One transformation.</h2>
+
+  <div class="grid">
+    <div class="act">
+      <span>ACT I</span>
+      <h3>The Dormant World</h3>
+      <p>A forgotten landscape slowly awakens from darkness.</p>
+    </div>
+    <div class="act">
+      <span>ACT II</span>
+      <h3>The Awakening</h3>
+      <p>Prismatic light, harmonic tones and the first signs of life.</p>
+    </div>
+    <div class="act">
+      <span>ACT III</span>
+      <h3>The Living Forest</h3>
+      <p>An interactive botanical world of light and movement.</p>
+    </div>
+    <div class="act">
+      <span>ACT IV</span>
+      <h3>The Cocoon</h3>
+      <p>A moth-inspired wearable sculpture begins its transformation.</p>
+    </div>
+    <div class="act">
+      <span>ACT V</span>
+      <h3>Velvet Obsidian Flux</h3>
+      <p>Whimsy dissolves into darkness, mystery and sonic intensity.</p>
+    </div>
+    <div class="act">
+      <span>ACT VI</span>
+      <h3>The Emergence</h3>
+      <p>A new world unfolds through light, sound and physical presence.</p>
+    </div>
+  </div>
+</section>
+
+<section id="technology">
+  <div class="section-label">003 / THE ENGINE</div>
+  <h2>Art meets technology.</h2>
+  <div class="image-panel"
+  style="background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400')">
+  </div>
+
+  <div class="technology">
+    <h3>GENERATIVE VISUALS</h3>
+    <p>Python, Pygame, OpenCV and custom projection effects.</p>
+  </div>
+  <div class="technology">
+    <h3>INTERACTIVE ELECTRONICS</h3>
+    <p>ESP32 controllers, sensors, LEDs and mechanical movement.</p>
+  </div>
+  <div class="technology">
+    <h3>HARMONIC SOUND DESIGN</h3>
+    <p>Ambient textures, evolving frequencies, musical layers and responsive sound.</p>
+  </div>
+  <div class="technology">
+    <h3>PROJECTION ENVIRONMENTS</h3>
+    <p>Transforming physical landscapes into immersive digital worlds.</p>
+  </div>
+</section>
+
+<section id="mission">
+  <div class="section-label">004 / THE VISION</div>
+  <h2>A world beyond the canvas.</h2>
+  <p>
+    LUMEN WILD explores what becomes possible when traditional
+    art meets accessible technology.
+  </p>
+  <p>
+    It is an independent creative experiment built from imagination,
+    experimentation, electronics, code and the natural environment.
+  </p>
+  <p>
+    The long-term vision is to create portable immersive installations,
+    interactive outdoor experiences and new forms of wearable art.
+  </p>
+</section>
+
+<footer>
+  <div class="eyebrow">THE FIRST EMERGENCE</div>
+  <h2>LUMEN WILD</h2>
+  <p>
+    December 30, 2026
+    <br><br>
+    A new artistic universe begins.
+    <br><br>
+    ✦ THE WORLD IS WAKING ✦
+  </p>
+</footer>
+
+</body>
+</html>
